@@ -1,4 +1,4 @@
-# Sales Analysis Dashboard – Excel
+# Sales Analysis – Excel
 
 ## Project Overview
 This project focuses on analyzing sales data to understand business performance, revenue trends, product sales, regional performance, and customer purchasing patterns. An interactive Excel dashboard was created to present key sales insights in a clear and visual format.
