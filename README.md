@@ -34,6 +34,3 @@ Interactive Sales Analysis Dashboard with filters for year, quarter, month, date
 
 ## Conclusion
 This analysis provides a clear overview of sales performance and helps identify important revenue trends, profitable product categories, and regional sales opportunities.
-
----
-**Project Type:** Data Analysis – Excel
